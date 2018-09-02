@@ -67,7 +67,8 @@ Love to take any Work/Tasks/Projects ownership.
 
 **EMPLOYER**	               **POSITION**	                      **DURATION**
 
-Tech Mahindra Ltd	       Technology Leader	              Dec 2016 – Present
+TechMahindra Ltd	       Technology Leader	              Dec 2016 – Present
+
 MPHASIS LTD	               Infrastructure Project Lead	      May 2011- Dec 2016
 
 SIFY TECHNOLOGIES LTD	       L2 ENGINEER SYSTEMS	              JUN 2008 - MAR 2011
