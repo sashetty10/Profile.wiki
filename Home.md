@@ -20,20 +20,20 @@ Love to take any Work/Tasks/Projects ownership.
 
 **HIGHLIGHTS OF MY IT SKILLS**
 
-Agile project management  
-Application security 
-IIS Management
-Active directory Administration	
-24 x 7 Technical Support
-Systems Installation, Configuration & Upgrading
-MS SQL Server
-Cloud technologies: Knowledge of Windows Azure operation and basic certification on AWS
-Automation Platform: - PowerShell DSC
-Tools & Utilities: Fortify, HP ALM, Jenkins, SonarQube
-Ticketing Tool: - JIRA, ITSM, BMC REMEDY
-Technologies: Java & .NET
-Security Skills:  Web Application Security, Secure Code Review, Vulnerability Assessment.
-Web/ Application Servers:  IIS 6.0, IIS 7.0, IIS 8.5
+* Agile project management  
+* Application security 
+* IIS Management
+* Active directory Administration	
+* 24 x 7 Technical Support
+* Systems Installation, Configuration & Upgrading
+* MS SQL Server
+* Cloud technologies: Knowledge of Windows Azure operation and basic certification on AWS
+* Automation Platform: - PowerShell DSC
+* Tools & Utilities: Fortify, HP ALM, Jenkins, SonarQube
+* Ticketing Tool: - JIRA, ITSM, BMC REMEDY
+* Technologies: Java & .NET
+* Security Skills:  Web Application Security, Secure Code Review, Vulnerability Assessment.
+* Web/ Application Servers:  IIS 6.0, IIS 7.0, IIS 8.5
 
 **Roles & Responsibilities**
 ***
@@ -136,8 +136,11 @@ Regular contributor for Microsoft TechNet forums, Google User Experience Researc
 **Academic Credentials**
 ***
 COURSE OF STUDY 	       PERIOD OF STUDY 	     CLASS OBTAINED 
+
 Bsc(Information Technology)	2002-2005 	     67% 
+
 10+2 (Computer Science)	        2000-2002 	     50% 
+
 10th/ SSLC	                1999-2000 	     64% 
                                 	    
 **Personal Interests: **
