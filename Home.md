@@ -151,10 +151,17 @@ Playing Cricket, Browsing Internet, answering technical forums, Discussing / par
 **Personal Dossier**
 
  Date of Birth       	:  23 June 1984
+
  Nationality		:  Indian
+
  Father name		:  Late. Premnath Shetty
+
  Mother name		:  Late. Usharani Shetty
+
  Marital Status		:  Married
+
  Current Address        :  Kukatpally| Hyderabad- 5600072| India
+
  Languages Known	:  English, Hindi, Kannada, Telugu and Tamil
+
  References		:  To be furnished upon request
